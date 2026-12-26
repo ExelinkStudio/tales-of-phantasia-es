@@ -7,7 +7,7 @@ Las versiones históricas fueron numeradas retrospectivamente para ordenar las e
 ## Narikiri Dungeon X
 
 ### v0.6 — Disponible · 12/12/2026
-[Descargar y ver publicación](https://github.com/ExeLink1/tales-of-phantasia-es/releases/tag/narikiri-v0.6)
+[Descargar y ver publicación](https://github.com/ExelinkStudio/tales-of-phantasia-es/releases/tag/narikiri-v0.6)
 
 **Añadido**
 - Siete imágenes explicativas del tutorial del armario y los menús adaptadas al español.
@@ -28,7 +28,7 @@ Las versiones históricas fueron numeradas retrospectivamente para ordenar las e
 
 
 ### v0.5 — Versión anterior · 12/12/2026
-[Descargar y ver publicación](https://github.com/ExeLink1/tales-of-phantasia-es/releases/tag/narikiri-v0.5)
+[Descargar y ver publicación](https://github.com/ExelinkStudio/tales-of-phantasia-es/releases/tag/narikiri-v0.5)
 
 **Corregido y mejorado**
 - Opening completo: se recuperó la temporización AVC y el empaquetado PSMF nativos para evitar el corte prematuro.
@@ -61,7 +61,7 @@ Las versiones históricas fueron numeradas retrospectivamente para ordenar las e
 ## Cross Edition
 
 ### v0.5 — Disponible · 12/12/2026
-[Descargar y ver publicación](https://github.com/ExeLink1/tales-of-phantasia-es/releases/tag/cross-v0.5)
+[Descargar y ver publicación](https://github.com/ExelinkStudio/tales-of-phantasia-es/releases/tag/cross-v0.5)
 
 **Corregido y mejorado**
 - Opening: reconstrucción de paquetes y marcas temporales con el transporte nativo de PSP.
@@ -94,7 +94,7 @@ Las versiones históricas fueron numeradas retrospectivamente para ordenar las e
 ## Exelink Parches
 
 ### v1.0 — Disponible
-[Descargar](https://github.com/ExeLink1/tales-of-phantasia-es/releases/tag/exelink-parches-v1.0)
+[Descargar](https://github.com/ExelinkStudio/tales-of-phantasia-es/releases/tag/exelink-parches-v1.0)
 
 - EXE portable Windows x64 y APK Android 8.0+.
 - Motor VCDIFF/xdelta sin compresión secundaria con comprobación de sumas de ventana.

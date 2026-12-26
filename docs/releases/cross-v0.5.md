@@ -1,6 +1,6 @@
 # Tales of Phantasia: Cross Edition en español · v0.5
 
-Este parche de [Exelink Studio](https://github.com/ExeLink1/tales-of-phantasia-es) traduce al español latino la aventura de Cress y Mint para PSP y PPSSPP. Podés iniciar Cross Edition directamente desde su propia ISO.
+Este parche de [Exelink Studio](https://github.com/ExelinkStudio/tales-of-phantasia-es) traduce al español latino la aventura de Cress y Mint para PSP y PPSSPP. Podés iniciar Cross Edition directamente desde su propia ISO.
 
 ![Tales of Phantasia: Cross Edition](../../assets/cross-feature.jpg)
 
@@ -18,4 +18,4 @@ Aplicalo sobre tu **ISO japonesa limpia de Tales of Phantasia - Narikiri Dungeon
 - SHA-256 del original: `C77F8B5C53531471FBE6E770AC623C1B1470A88F2C21341821139002906AD137`
 - SHA-256 del parche: `3B4893FD7CAB503AD9127D67E163745C929EF0ECF30DD2936F14447DAD38845A`
 - SHA-256 del resultado: `4AEF970518333792C4100422D317789240950B76C32C34D0C68513F0A7C1DBA0`
-[Guía](https://github.com/ExeLink1/tales-of-phantasia-es/blob/main/docs/INSTALACION.md) · [Parcheador Windows/Android](https://github.com/ExeLink1/tales-of-phantasia-es/releases/tag/exelink-parches-v1.0)
+[Guía](https://github.com/ExelinkStudio/tales-of-phantasia-es/blob/main/docs/INSTALACION.md) · [Parcheador Windows/Android](https://github.com/ExelinkStudio/tales-of-phantasia-es/releases/tag/exelink-parches-v1.0)

@@ -17,4 +17,4 @@ Usá la ISO japonesa limpia de Narikiri Dungeon X, no una ROM ya traducida.
 - SHA-256 del original: `C77F8B5C53531471FBE6E770AC623C1B1470A88F2C21341821139002906AD137`
 - SHA-256 del parche: `9FA7850F5ED26F9B81FD04ED11BD6377AFF18EAB396405F8BAEAB2852CC50CC5`
 - SHA-256 del resultado: `7D984A04D4F28BE059C9C08B30A4DF890C0BD4F1382918E9A02AC674AE6BE459`
-[Guía](https://github.com/ExeLink1/tales-of-phantasia-es/blob/main/docs/INSTALACION.md) · [Parcheador Windows/Android](https://github.com/ExeLink1/tales-of-phantasia-es/releases/tag/exelink-parches-v1.0)
+[Guía](https://github.com/ExelinkStudio/tales-of-phantasia-es/blob/main/docs/INSTALACION.md) · [Parcheador Windows/Android](https://github.com/ExelinkStudio/tales-of-phantasia-es/releases/tag/exelink-parches-v1.0)

@@ -1,8 +1,8 @@
 # Tales of Phantasia: Narikiri Dungeon X en español · v0.6
 
-Con este parche de [Exelink Studio](https://github.com/ExeLink1/tales-of-phantasia-es) podés jugar la aventura de Dio y Mell en español latino en PSP y PPSSPP. Incluye diálogos, menús, ayudas de combate y la apertura subtitulada.
+Con este parche de [Exelink Studio](https://github.com/ExelinkStudio/tales-of-phantasia-es) podés jugar la aventura de Dio y Mell en español latino en PSP y PPSSPP. Incluye diálogos, menús, ayudas de combate y la apertura subtitulada.
 
-![Narikiri Dungeon X v0.6 en español](https://github.com/ExeLink1/tales-of-phantasia-es/raw/main/assets/narikiri-v06-feature.jpg)
+![Narikiri Dungeon X v0.6 en español](https://github.com/ExelinkStudio/tales-of-phantasia-es/raw/main/assets/narikiri-v06-feature.jpg)
 
 ## ✦ Novedades de la versión 0.6
 
@@ -32,6 +32,6 @@ Descargá `Narikiri-Dungeon-X-ES-v0.6.xdelta` (306,0 MiB). Aplicalo directamente
 - SHA-256 del resultado: `F0C72F2153AAE7551FEE0C0CD35163A1F63DF6AA6219D040609EA70AD62D8872`
 - Tamaño del resultado: 1.116.188.672 bytes.
 
-[Parcheador Windows y Android](https://github.com/ExeLink1/tales-of-phantasia-es/releases/tag/exelink-parches-v1.0) · [Guía](https://github.com/ExeLink1/tales-of-phantasia-es/blob/main/docs/INSTALACION.md) · [Historial](https://github.com/ExeLink1/tales-of-phantasia-es/blob/main/CHANGELOG.md)
+[Parcheador Windows y Android](https://github.com/ExelinkStudio/tales-of-phantasia-es/releases/tag/exelink-parches-v1.0) · [Guía](https://github.com/ExelinkStudio/tales-of-phantasia-es/blob/main/docs/INSTALACION.md) · [Historial](https://github.com/ExelinkStudio/tales-of-phantasia-es/blob/main/CHANGELOG.md)
 
 ☕ [Apoyá voluntariamente a Exelink Studio en Ko-fi](https://ko-fi.com/exelink_studio). ¡Gracias por acompañar el proyecto! Las descargas siguen siendo gratuitas.

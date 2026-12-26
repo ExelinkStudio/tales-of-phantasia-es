@@ -12,4 +12,4 @@ Herramienta propia y ligera para aplicar nuestros parches localmente.
 ## SHA-256
 - EXE: `0F1FF043232CE4D7370449BD269D62D88208A5CAE69EA88A48E7C6005619399E`
 - APK: `A4F16A938C86718758245D55B7EE1CA27D56E190745489D8D0DEE8DFB02F35BF`
-[Guía de instalación](https://github.com/ExeLink1/tales-of-phantasia-es/blob/main/docs/INSTALACION.md)
+[Guía de instalación](https://github.com/ExelinkStudio/tales-of-phantasia-es/blob/main/docs/INSTALACION.md)

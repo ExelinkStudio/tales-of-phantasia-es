@@ -1,6 +1,6 @@
 # Cómo instalar los parches de Tales of Phantasia en español para PSP y PPSSPP
 
-Para jugar **Narikiri Dungeon X** o **Cross Edition** en español latino, descargá el parche de [Exelink Studio](https://github.com/ExeLink1/tales-of-phantasia-es) que corresponda y aplicalo en Windows o Android. Después podés pasar la ISO resultante a tu PSP o abrirla en PPSSPP.
+Para jugar **Narikiri Dungeon X** o **Cross Edition** en español latino, descargá el parche de [Exelink Studio](https://github.com/ExelinkStudio/tales-of-phantasia-es) que corresponda y aplicalo en Windows o Android. Después podés pasar la ISO resultante a tu PSP o abrirla en PPSSPP.
 
 ## Base compatible con los dos parches
 
@@ -20,13 +20,13 @@ Aunque el nombre del archivo puede variar, el tamaño y la huella deben coincidi
 
 | Archivo de entrada | Parche | Nombre de salida sugerido |
 | :--- | :--- | :--- |
-| ISO japonesa original ULJS00293 | [`Narikiri-Dungeon-X-ES-v0.6.xdelta`](https://github.com/ExeLink1/tales-of-phantasia-es/releases/download/narikiri-v0.6/Narikiri-Dungeon-X-ES-v0.6.xdelta) | `Narikiri Dungeon X ES v0.6.iso` |
-| ISO japonesa original ULJS00293 | [`Cross-Edition-ES-v0.5.xdelta`](https://github.com/ExeLink1/tales-of-phantasia-es/releases/download/cross-v0.5/Cross-Edition-ES-v0.5.xdelta) | `Cross Edition ES v0.5.iso` |
+| ISO japonesa original ULJS00293 | [`Narikiri-Dungeon-X-ES-v0.6.xdelta`](https://github.com/ExelinkStudio/tales-of-phantasia-es/releases/download/narikiri-v0.6/Narikiri-Dungeon-X-ES-v0.6.xdelta) | `Narikiri Dungeon X ES v0.6.iso` |
+| ISO japonesa original ULJS00293 | [`Cross-Edition-ES-v0.5.xdelta`](https://github.com/ExelinkStudio/tales-of-phantasia-es/releases/download/cross-v0.5/Cross-Edition-ES-v0.5.xdelta) | `Cross Edition ES v0.5.iso` |
 
 **Para tener ambos juegos:** aplicá Narikiri al original, guardá su ISO y luego elegí de nuevo el original japonés (no el resultado de Narikiri). Aplicá Cross y guardalo con otro nombre. Cada parche produce una ISO independiente. No sobrescribas la base ni combines parches.
 
 ### Windows
-1. Descargá el archivo EXE portable y el xdelta elegido en [Releases](https://github.com/ExeLink1/tales-of-phantasia-es/releases).
+1. Descargá el archivo EXE portable y el xdelta elegido en [Releases](https://github.com/ExelinkStudio/tales-of-phantasia-es/releases).
 2. Ejecutá Exelink Parches, seleccioná el original, el parche y un destino distinto.
 3. Pulsá **Aplicar parche** y esperá la confirmación. No sobrescribas tu copia original.
 4. Abrí la ISO nueva con PPSSPP o transferila a tu PSP.
@@ -58,11 +58,11 @@ Si la aplicación informa que el archivo no coincide o el emulador detecta un fa
 
 ## Adjuntar una partida
 
-Si el error ocurre durante el juego, nos ayuda mucho recibir una partida guardada **justo antes del fallo**. Así podemos repetir tus pasos y probar la corrección. Si no tenés una partida a mano, igual podés [reportar el error](https://github.com/ExeLink1/tales-of-phantasia-es/issues/new?template=reporte.yml).
+Si el error ocurre durante el juego, nos ayuda mucho recibir una partida guardada **justo antes del fallo**. Así podemos repetir tus pasos y probar la corrección. Si no tenés una partida a mano, igual podés [reportar el error](https://github.com/ExelinkStudio/tales-of-phantasia-es/issues/new?template=reporte.yml).
 
 1. **Buscá el guardado.** En PSP o PPSSPP, abrí `PSP/SAVEDATA` y buscá la carpeta de esa partida. El nombre empieza por `ULJS00293`. Si hay varias, compará la fecha y la hora con las del menú **Continuar**.
 2. **Prepará el ZIP.** Comprimí una copia de esa carpeta completa, con todos sus archivos. Conservá el original. Si solo tenés un guardado rápido de PPSSPP, comprimí el archivo `.ppst` correspondiente de `PSP/PPSSPP_STATE` e indicá la versión exacta del emulador.
 3. **Revisá el contenido antes de subirlo.** El reporte y sus adjuntos serán públicos. Dejá fuera la ISO, las demás partidas y cualquier dato personal.
-4. **[Abrí el formulario de error](https://github.com/ExeLink1/tales-of-phantasia-es/issues/new?template=reporte.yml)** y adjuntá el ZIP de hasta 25 MB en **Partida guardada antes del error**. Indicá qué hacer después de cargarla, por ejemplo, a qué lugar entrar o con qué personaje hablar.
+4. **[Abrí el formulario de error](https://github.com/ExelinkStudio/tales-of-phantasia-es/issues/new?template=reporte.yml)** y adjuntá el ZIP de hasta 25 MB en **Partida guardada antes del error**. Indicá qué hacer después de cargarla, por ejemplo, a qué lugar entrar o con qué personaje hablar.
 
 Si no encontrás la carpeta, consultá [dónde guarda las partidas PPSSPP](https://www.ppsspp.org/docs/troubleshooting/my-saves-wont-load/).
