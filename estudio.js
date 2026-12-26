@@ -171,23 +171,29 @@ bind('.copy-hash', async () => {
 const address=one('input',share);
 const sendLink=one('.native-share',share);
 const copyHint=one('#copy-hint',share);
+const shareArt=one('.share-preview img',share);
+// La tarjeta del estudio siempre se puede recuperar al salir de una ficha.
+const studioShare={
+  title:one('#share-name',share).textContent,
+  caption:one('#share-info',share).textContent,
+  src:shareArt.src,alt:shareArt.alt
+};
 let messageToShare;
 bind('.share', e=>{
   const button=e.currentTarget;
   const card=button.closest('.game')||document.getElementById(button.dataset.shareId||'');
   const link=card?one('.game-link',card).href:new URL(document.documentElement.dataset.root||'/',location.href).href;
-  const title=card?one('.game-title p',card).textContent+' · '+card.dataset.title:'ExeLink Studio';
+  const title=card?one('.game-title p',card).textContent+' · '+card.dataset.title:studioShare.title;
   const caption=card?
     [card.dataset.console,card.dataset.version,card.dataset.state==='disponible'?'Parche gratis en español latino':'Traducción en curso'].filter(Boolean).join(' · '):
-    'Traducciones de PSP y GBA en español latino';
+    studioShare.caption;
   one('#sharetitle').textContent=card?'Compartir traducción':'Compartir el proyecto';
   one('#share-name').textContent=title;
   one('#share-info').textContent=caption;
-  const art=one('.share-preview img');
-  art.src=card?.dataset.preview||(document.documentElement.dataset.root||'/')+'assets/social/hero-v06.jpg';
-  art.alt=card?'Portada de '+card.dataset.title:'ExeLink Studio';
+  shareArt.src=card?.dataset.preview||studioShare.src;
+  shareArt.alt=card?'Portada de '+card.dataset.title:studioShare.alt;
   address.value=link;
-  messageToShare={title,text:title+' · '+caption,url:link};
+  messageToShare={title,text:card?title+' · '+caption:caption,url:link};
   copyHint.textContent='';
   sendLink.hidden=typeof navigator.share!=='function';
   openDialog(share,button);
