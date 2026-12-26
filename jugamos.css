@@ -1,0 +1,66 @@
+/* Portada del estudio. Las fichas conservan su propia cabecera. */
+#inicio {
+  --panorama: 100%;
+  --escala: clamp(2rem, min(11.85vw, 8.25vh + 1rem), 5.75rem);
+}
+#inicio .landscape {
+  background-position: center bottom;
+  background-size: var(--panorama) auto;
+}
+#inicio .hero-copy { padding-top: clamp(2.25rem, 4.2vw, 4.5rem); padding-bottom: max(7.85rem, 16vw) }
+#inicio .eyebrow { font-size: clamp(.875rem, 1.15vw, 1.03rem) }
+#inicio h1 {
+  font-size: var(--escala);
+  line-height: 1.1;
+  letter-spacing: -.031em;
+  margin: .41em auto 0;
+  text-shadow: 0 .053em #30225e;
+}
+#inicio h1 em {
+  font-size: 1.44em;
+  line-height: .93;
+  margin-top: .045em;
+  color: #cdafff;
+  text-shadow: 0 .042em #7854bb, 0 .081em #492987, 0 .105em #301861;
+}
+#inicio .hero-copy>p { margin: 1.55rem auto 0; max-width: 35em }
+#inicio .actions { margin-top: 1.7rem }
+#inicio .night span { pointer-events:none }
+#inicio .night span:nth-child(1) { --x: 10%; --y: 19% }
+#inicio .night span:nth-child(2) { --x: 85%; --y: 9% }
+#inicio .night span:nth-child(3) { --x: 94%; --y: 46% }
+#inicio .night span:nth-child(4) { --x: 5%; --y: 59% }
+#inicio .night span:nth-child(5) { --x: 29%; --y: 4% }
+#inicio .night span:nth-child(6) { --x: 19%; --y: 73% }
+#inicio .night span:nth-child(7) { --x: 80%; --y: 53% }
+#inicio .night span:nth-child(8) { --x: 31%; --y: 78% }
+#inicio .estrella {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  pointer-events: none; z-index: 1;
+}
+@media (max-width: 48rem) {
+  #inicio { --panorama: 105%; --escala: min(11.85vw, 3.7rem) }
+  #inicio .hero-copy { padding-top: 2.35rem; padding-bottom: max(7.85rem, 30vw) }
+  #inicio .hero-copy>p { font-size: 1.06rem; max-width: min(18.4em, 100%); line-height: 1.4; margin-top: 1.35rem }
+  #inicio .actions { flex-direction: column; margin-top: 1.72rem; gap: .8rem }
+  #inicio .actions .btn { width: min(16.15rem, 90%); font-size: 1rem; min-height: 3.06rem; gap: .54rem }
+  #inicio .night span:nth-child(n) { display:block }
+  #inicio .night span:nth-child(4) { --x: 5%; --y: 55% }
+  #inicio .night span:nth-child(6) { --x: 8%; --y: 79% }
+  #inicio .night span:nth-child(7) { --x: 94%; --y: 70% }
+  #inicio .night span:nth-child(8) { --x: 46%; --y: 84% }
+}
+@media (max-width: 22.5rem) {
+  #inicio .hero-copy { padding-top: 2rem }
+  #inicio .hero-copy>p { font-size: 1rem }
+  #inicio .actions .btn { font-size: .96rem }
+}
+/* El título sigue siendo legible sin JavaScript, incluso si falla la carga. */
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  #inicio h1 { animation: entrada-titulo .3s ease-in both }
+  @keyframes entrada-titulo { 0%,55% {opacity:0} 100% {opacity:1} }
+}
+@media (prefers-reduced-motion: reduce) {
+  #inicio h1 { clip-path:none !important }
+  #inicio .estrella { display:none }
+}
