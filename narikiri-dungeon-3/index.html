@@ -25,13 +25,13 @@
 <link rel="preload" as="image" href="../assets/noche.webp" fetchpriority="high">
 <link rel="preload" href="../fonts/Jersey10.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="../fonts/Poppins_700Bold.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="../estudio.css?v=gba-gallery">
+<link rel="stylesheet" href="../estudio.css?v=gif-completos">
 <link rel="icon" href="../assets/exelink-logo.png">
 <link rel="stylesheet" href="../catalogo.css?v=gba-gallery">
 <link rel="stylesheet" href="../comunidad.css">
 <link rel="stylesheet" href="../enlaces.css">
 <link rel="stylesheet" href="../instalacion.css?v=2">
-<script src="../estudio.js?v=gba-gallery" defer></script>
+<script src="../estudio.js?v=gif-completos" defer></script>
 <script src="../catalogo.js?v=gba-v01" defer></script>
 <script src="../comunidad.js" defer></script>
 </head>
@@ -190,12 +190,16 @@
         </div>
         <div class="game-info">
           <p>Viajá en el tiempo con Cless y Mint en la versión para PSP de la aventura original.</p>
-          <div class="shots" aria-label="Capturas de Cross Edition">
-            <button data-open="cross" data-shot="0" aria-label="Ampliar menú de inicio de Cross Edition" aria-haspopup="dialog">
+          <div class="shots shots-featured shots-four" data-featured-shot="0" role="group" aria-label="Capturas de Cross Edition">
+            <button type="button" data-open="cross" data-shot="0" aria-label="Ampliar GIF de Cross Edition" aria-haspopup="dialog">
+              <img src="../assets/cross-v05-aventura-preview.png" data-gif-parts="../assets/cross-v05-aventura.gif.part1 ../assets/cross-v05-aventura.gif.part2" data-caption="Aventura en Cross Edition" alt="GIF de Cross Edition en español" loading="lazy" decoding="async" width="480" height="272">
+              <span class="gif-badge" aria-hidden="true">GIF</span>
+            </button>
+            <button data-open="cross" data-shot="1" aria-label="Ampliar menú de inicio de Cross Edition" aria-haspopup="dialog">
               <img src="../assets/cross-v05-titulo.png" alt="Menú de inicio de Cross Edition en español" loading="lazy" width="480" height="272"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-expand"/></svg>
-            </button><button data-open="cross" data-shot="1" aria-label="Ampliar opciones de Cross Edition" aria-haspopup="dialog">
+            </button><button data-open="cross" data-shot="2" aria-label="Ampliar opciones de Cross Edition" aria-haspopup="dialog">
               <img src="../assets/cross-v05-opciones.png" alt="Opciones de Cross Edition en español" loading="lazy" width="480" height="272"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-expand"/></svg>
-            </button><button data-open="cross" data-shot="2" aria-label="Ampliar modo de sonido de Cross Edition" aria-haspopup="dialog">
+            </button><button data-open="cross" data-shot="3" aria-label="Ampliar modo de sonido de Cross Edition" aria-haspopup="dialog">
               <img src="../assets/cross-v05-sonido.png" alt="Modo de sonido de Cross Edition en español" loading="lazy" width="480" height="272"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-expand"/></svg>
             </button>
           </div>
@@ -220,20 +224,24 @@
           </div>
           <div class="game-info">
           <p>Acompañá a Frio y Caro, cambiá de traje y descubrí habilidades de los héroes de la saga Tales of.</p>
-          <div class="shots shots-featured shots-gba shots-four" data-featured-shot="0" role="group" aria-label="Capturas de Narikiri Dungeon 2">
-            <button type="button" data-open="nd2" data-shot="0" aria-label="Ampliar Pantalla de título de Narikiri Dungeon 2 en español" aria-haspopup="dialog">
+          <div class="shots shots-featured shots-gba" data-featured-shot="0" role="group" aria-label="Capturas de Narikiri Dungeon 2">
+            <button type="button" data-open="nd2" data-shot="0" aria-label="Ampliar GIF de Narikiri Dungeon 2" aria-haspopup="dialog">
+              <img src="../assets/nd2-v01-aventura.gif" data-caption="Aventura en Narikiri Dungeon 2" alt="GIF de Narikiri Dungeon 2 en español" loading="lazy" decoding="async" width="240" height="160">
+              <span class="gif-badge" aria-hidden="true">GIF</span>
+            </button>
+            <button type="button" data-open="nd2" data-shot="1" aria-label="Ampliar Pantalla de título de Narikiri Dungeon 2 en español" aria-haspopup="dialog">
               <img src="../assets/nd2-v01-inicio.png" data-caption="Pantalla de título" alt="Pantalla de título de Narikiri Dungeon 2 en español" loading="lazy" decoding="async" width="240" height="160">
               <svg class="ic" aria-hidden="true"><use href="#i-expand"/></svg>
             </button>
-            <button type="button" data-open="nd2" data-shot="1" aria-label="Ampliar Diálogo con Eida de Narikiri Dungeon 2 en español" aria-haspopup="dialog">
+            <button type="button" data-open="nd2" data-shot="2" aria-label="Ampliar Diálogo con Eida de Narikiri Dungeon 2 en español" aria-haspopup="dialog">
               <img src="../assets/nd2-v01-eida.png" data-caption="Diálogo con Eida" alt="Diálogo con Eida de Narikiri Dungeon 2 en español" loading="lazy" decoding="async" width="240" height="160">
               <svg class="ic" aria-hidden="true"><use href="#i-expand"/></svg>
             </button>
-            <button type="button" data-open="nd2" data-shot="2" aria-label="Ampliar Combate de Narikiri Dungeon 2 en español" aria-haspopup="dialog">
+            <button type="button" data-open="nd2" data-shot="3" aria-label="Ampliar Combate de Narikiri Dungeon 2 en español" aria-haspopup="dialog">
               <img src="../assets/nd2-v01-combate.png" data-caption="Combate" alt="Combate de Narikiri Dungeon 2 en español" loading="lazy" decoding="async" width="240" height="160">
               <svg class="ic" aria-hidden="true"><use href="#i-expand"/></svg>
             </button>
-            <button type="button" data-open="nd2" data-shot="3" aria-label="Ampliar Diálogo con Cress de Narikiri Dungeon 2 en español" aria-haspopup="dialog">
+            <button type="button" data-open="nd2" data-shot="4" aria-label="Ampliar Diálogo con Cress de Narikiri Dungeon 2 en español" aria-haspopup="dialog">
               <img src="../assets/nd2-v01-dialogo.png" data-caption="Diálogo con Cress" alt="Diálogo con Cress de Narikiri Dungeon 2 en español" loading="lazy" decoding="async" width="240" height="160">
               <svg class="ic" aria-hidden="true"><use href="#i-expand"/></svg>
             </button>

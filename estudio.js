@@ -70,7 +70,7 @@ gameButtons.replaceChildren();
 for (const card of all('.game[data-state="disponible"]')) {
   const meta = card.dataset;
   const shots = all('.shots img', card).map(image => ({
-    src: image.getAttribute('src'),
+    src: image.getAttribute('src'), image,
     title: image.dataset.caption || image.alt.split(' de ' + meta.title)[0],
     alt: image.alt
   }));
@@ -85,6 +85,38 @@ for (const card of all('.game[data-state="disponible"]')) {
   gameButtons.append(btn);
 }
 const screenImage = one('#screen');
+// En las animaciones grandes se carga el GIF original en dos partes, sin recortar ni volver a codificar.
+const gifLoads = new WeakMap();
+function loadOriginalGif(image) {
+  if (!image.dataset.gifParts) return Promise.resolve(image.src);
+  if (gifLoads.has(image)) return gifLoads.get(image);
+  const loading = Promise.all(image.dataset.gifParts.split(' ').map(async path => {
+    const res = await fetch(path);
+    if (!res.ok) throw new Error('No se pudo cargar la animación');
+    return res.arrayBuffer();
+  })).then(parts => {
+    const url = URL.createObjectURL(new Blob(parts, {type:'image/gif'}));
+    image.src = url;
+    if (gallery.open && editions[game]?.shots[position]?.image === image) screenImage.src = url;
+    return url;
+  }).catch(() => {
+    gifLoads.delete(image);
+    return image.src;
+  });
+  gifLoads.set(image, loading);
+  return loading;
+}
+const largeGifs = all('[data-gif-parts]');
+if ('IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) if (entry.isIntersecting) {
+      loadOriginalGif(entry.target);
+      observer.unobserve(entry.target);
+    }
+  }, {rootMargin:'200px'});
+  largeGifs.forEach(image => observer.observe(image));
+} else largeGifs.forEach(loadOriginalGif);
+
 function setShot(key, index) {
   const item = editions[key];
   game = key;
@@ -100,7 +132,8 @@ function setShot(key, index) {
     });
   }
   screenImage.classList.toggle('is-gba', item.console === 'GBA');
-  screenImage.src = img.src;
+  screenImage.src = img.image.src || img.src;
+  if (img.image.dataset.gifParts) loadOriginalGif(img.image);
   screenImage.alt = img.alt;
   one('#screen-name').textContent = img.title + ' · ' + item.version;
   one('#features').textContent = item.text;
