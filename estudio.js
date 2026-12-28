@@ -65,8 +65,7 @@ for (const modal of all('dialog')) {
 }
 bind('.guide-pick', e => openDialog(guide, e.currentTarget));
 const editions = Object.create(null);
-const gameButtons = one('.edition');
-gameButtons.replaceChildren();
+const releaseLabel = data => (data.channel === 'beta' ? 'Beta ' : '') + (data.version || '');
 for (const card of all('.game[data-state="disponible"]')) {
   const meta = card.dataset;
   const shots = all('.shots img', card).map(image => ({
@@ -76,13 +75,9 @@ for (const card of all('.game[data-state="disponible"]')) {
   }));
   if (!shots.length) continue;
   editions[card.id] = {
-    title:meta.title, version:meta.version, size:meta.size, text:meta.features, console:meta.console,
+    title:meta.title, version:releaseLabel(meta), size:meta.size, text:meta.features, console:meta.console,
     patch:one('.get', card).getAttribute('href'), shots
   };
-  const btn = document.createElement('button');
-  btn.dataset.game = card.id;
-  btn.textContent = meta.title;
-  gameButtons.append(btn);
 }
 const screenImage = one('#screen');
 // En las animaciones grandes se carga el GIF original en dos partes, sin recortar ni volver a codificar.
@@ -135,12 +130,12 @@ function setShot(key, index) {
   screenImage.src = img.image.src || img.src;
   if (img.image.dataset.gifParts) loadOriginalGif(img.image);
   screenImage.alt = img.alt;
+  one('#gtitle').textContent = item.title;
   one('#screen-name').textContent = img.title + ' · ' + item.version;
   one('#features').textContent = item.text;
   one('#selected').href = item.patch;
   one('#selected span').textContent = 'Descargar · ' + item.size;
   one('#selected').setAttribute('aria-label','Descargar parche de ' + item.title + ' ' + item.version + ', ' + item.size);
-  for (const btn of all('[data-game]')) btn.setAttribute('aria-pressed', String(key === btn.dataset.game));
   for (const btn of all('[data-index]')) btn.setAttribute('aria-pressed', String(position === Number(btn.dataset.index)));
 }
 bind('[data-open]', e => {
@@ -150,7 +145,6 @@ bind('[data-open]', e => {
   setShot(btn.dataset.open, Number(btn.dataset.shot));
   openDialog(gallery, fromGuide ? null : btn);
 });
-bind('[data-game]', e => setShot(e.currentTarget.dataset.game, 0));
 one('.dots').addEventListener('click',e=>{
   const dot = e.target.closest('[data-index]');
   if(dot) setShot(game, Number(dot.dataset.index));
@@ -219,7 +213,7 @@ bind('.share', e=>{
   const link=card?one('.game-link',card).href:new URL(document.documentElement.dataset.root||'/',location.href).href;
   const title=card?one('.game-title p',card).textContent+' · '+card.dataset.title:studioShare.title;
   const caption=card?
-    [card.dataset.console,card.dataset.version,card.dataset.state==='disponible'?'Parche gratis en español latino':'Traducción en curso'].filter(Boolean).join(' · '):
+    [card.dataset.console,releaseLabel(card.dataset),card.dataset.state==='disponible'?'Parche gratis en español latino':'En preparación'].filter(Boolean).join(' · '):
     studioShare.caption;
   one('#sharetitle').textContent=card?'Compartir traducción':'Compartir el proyecto';
   one('#share-name').textContent=title;

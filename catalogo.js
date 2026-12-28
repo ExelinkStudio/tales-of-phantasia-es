@@ -3,12 +3,13 @@
   const icon = id => '<svg aria-hidden="true" class="ic"><use href="#i-'+id+'"/></svg>';
   const field = one('#q'), select = one('#availability'), platforms = one('#platforms');
   const savedFilter = one('.saved-only'), counts = one('#results-info'), clear = one('#clear-all');
-  const catalog = one('#descargas'), coming = one('#proximos'), empty = one('.empty');
+  const catalog = one('#descargas'), empty = one('.empty');
   const storageKey = 'exelink.guardados.1';
   const normalize = text => text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
     .replace(/[^a-z0-9]+/g, ' ').trim();
   const terms = text => normalize(text)
     .replace(/\b(?:game ?boy advance|gba)\b/g,'gba')
+    .replace(/\bplay ?station ?2\b/g,'ps2')
     .replace(/\bplay ?station portable\b/g,'psp')
     .replace(/\b(?:narikiri dungeon |narikiri |nd)(ii|iii)\b/g,(_,n)=>'narikiri '+n.length)
     .replace(/\b(?:2 y 3|2 3)\b/g,'nd23')
@@ -25,7 +26,7 @@
     const data = node.dataset;
     const series = one('.game-title p',node).textContent;
     const status = data.state === 'disponible' ? 'disponible disponibles descargable' : 'proximo proximos en traduccion en desarrollo proximamente';
-    const words = new Set(normalize([data.title,series,data.console,data.tags,status,'espanol latino'].join(' ')).split(' '));
+    const words = new Set(normalize([data.title,series,data.console,data.tags,data.channel,status,'espanol latino'].join(' ')).split(' '));
     const save = document.createElement('button');
     save.className = 'save-game';
     save.innerHTML = icon('bookmark');
@@ -40,7 +41,7 @@
     button.setAttribute('aria-controls','catalog-results');
     button.innerHTML = icon(!name?'grid':['PSP','GBA'].includes(name)?name.toLowerCase():'pad')+'<span></span><b></b>';
     one('span',button).textContent = name || 'Todos';
-    button.title = ({GBA:'Game Boy Advance', PSP:'PlayStation Portable'})[name] || name || 'Todas las consolas';
+    button.title = ({GBA:'Game Boy Advance', PSP:'PlayStation Portable', PS2:'PlayStation 2'})[name] || name || 'Todas las consolas';
     platforms.append(button);
     button.addEventListener('click', () => {
       platform = name === platform ? '' : name;
@@ -106,13 +107,13 @@
     note.textContent='Nueva versión disponible';
     one('.game-info',node).prepend(note);
     const showNews = event=>{
-      one('#release-name').textContent=title+' · '+card.version;
+      one('#release-name').textContent=title+' · '+releaseLabel(d);
       one('#what-changed').textContent=d.changes;
       const date = new Intl.DateTimeFormat('es-AR',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(d.date));
       one('.release-info').textContent = card.platform+' · '+date+' · '+d.size;
       one('#notes').href=anchor.href;
       one('#release-file').href=one('.get',node).href;
-      one('#release-file span').textContent='Descargar '+card.version;
+      one('#release-file span').textContent='Descargar '+releaseLabel(d);
       const wasNew = !note.hidden;
       openDialog(one('#novedad'),event.currentTarget===note ? label : event.currentTarget);
       if(wasNew) {
@@ -188,7 +189,7 @@
       const systems=[...new Set(allMatches.map(c=>c.platform))];
       title.textContent='Hay coincidencias fuera de tus filtros';
       message.textContent=allMatches.length===1 ?
-        allMatches[0].title+' está en '+allMatches[0].platform+(allMatches[0].status==='proximo'?' y sigue en traducción.':'.') :
+        allMatches[0].title+' está en '+allMatches[0].platform+(allMatches[0].status==='proximo'?' y está en preparación.':'.') :
         'Podés encontrar '+formatCount(allMatches.length,'juego','juegos')+' en '+systems.join(' y ')+'.';
       suggest.hidden=true;
       next.textContent=field.value.trim()?'Quitar filtros y conservar la búsqueda':'Ver todo el catálogo';
@@ -222,11 +223,12 @@
       c.node.hidden=!visible.includes(c);
       markSaved(c);
     });
-    const firstCount=visible.filter(c=>c.node.closest('.released')).length;
-    const gbaCount=visible.filter(c=>c.node.closest('#proximos')).length;
-    one('.released').hidden=!firstCount;
-    coming.hidden=!gbaCount;
-    one('.guide-pick').hidden=firstCount<2;
+    for(const section of all('#catalog-results .released, #catalog-results > section')){
+      const n=visible.filter(c=>section.contains(c.node)).length;
+      section.hidden=!n;
+      one('.games',section)?.classList.toggle('single',n===1);
+      if(section.classList.contains('released'))one('.guide-pick').hidden=n<2;
+    }
     empty.hidden=!!visible.length;
     if(!visible.length)showEmpty(query,allMatches);
     const total=cards.filter(c=>list.has(c.id)).length;
@@ -237,12 +239,10 @@
     one('kbd').hidden=!!field.value;
     clear.hidden=!active;
     select.parentElement.classList.toggle('filtered',!!select.value);
-    counts.textContent=ready&&future?formatCount(ready,'disponible','disponibles')+' · '+future+' en traducción':ready?
-      formatCount(ready,'disponible','disponibles'):future?future+' en traducción':'Sin resultados';
+    counts.textContent=ready&&future?formatCount(ready,'disponible','disponibles')+' · '+future+' en preparación':ready?
+      formatCount(ready,'disponible','disponibles'):future?future+' en preparación':'Sin resultados';
     one('.browse-info').dataset.total=formatCount(visible.length,'juego','juegos');
     one('.browse-info').classList.toggle('applied',active);
-    one('.games',coming).classList.toggle('single',gbaCount===1);
-    one('.released .games').classList.toggle('single',firstCount===1);
     if(sync)writeURL();
     highlight();
   }
@@ -255,11 +255,11 @@
     const dialog=one('#anuncio'), image=one('img',dialog);
     one('#anuncio-t').textContent=card.dataset.title;
     image.src=one('.art',card).src;
-    image.alt='Portada de Tales of the World · '+card.dataset.title+' para '+card.dataset.console;
+    image.alt='Portada de '+card.dataset.title+' para '+card.dataset.console;
     openDialog(dialog,e.currentTarget);
   });
   bind('.to-search',()=>{openMenu(false);goToCatalog(true)});
-  bind('a[href="#proximos"]',()=>{if(coming.hidden)reset()});
+  bind('a[href="#proximos"],a[href="#proyectos"]',e=>{if(one(e.currentTarget.hash).hidden)reset()});
   bind('.install a[href="#descargas"]',()=>{if(one('.released').hidden)reset()});
   bind('.hero a[href="#descargas"]',()=>reset());
   field.addEventListener('input',()=>update());

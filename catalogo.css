@@ -90,8 +90,6 @@
 .release-info{font-size:.97rem;color:var(--sub);margin-bottom:1rem}
 #novedad .dialog-end{padding-bottom:.3rem}
 #status{width:max-content;max-width:min(92%,36rem);pointer-events:none}
-.edition{flex-wrap:wrap}
-.edition button{min-width:9rem}
 .install .section-head h2{font-size:clamp(1.72rem,2.8vw,2.36rem)}
 
 @media(max-width:1140px){
@@ -156,7 +154,6 @@
   .search-box{padding-left:.8rem;gap:.5rem}
   .catalog .section-head{margin-bottom:1rem}
   .install .section-head h2{max-width:100%}
-  .edition button{min-width:6rem}
   .empty p{font-size:1rem}
   .empty h3{font-size:1.35rem}
 }
@@ -239,3 +236,47 @@
 .game.nd3{--panel:#0f2232;--shade:#123743;--accent:#9ce9c0;--edge:#276155}
 .gba-games .art{width:75%;object-position:66% center}
 .gba-games .nd3 .art{object-position:70% center}
+
+/* La ficha de un proyecto en preparación no ofrece una descarga. */
+#proyectos{margin-top:3rem}
+#platforms button[data-platform="PS2"] .ic{color:#ffbbae}
+#platforms button[data-platform="PS2"][aria-pressed=true]{background:#ffbbae;border-color:#ffcfbd}
+#platforms button[data-platform="PS2"][aria-pressed=true] .ic{color:inherit}
+.game.destiny{--accent:#ffc2b4;--panel:#251831;--shade:#47223e;--edge:#6f405b}
+.destiny .poster{background:linear-gradient(118deg,var(--shade),var(--panel) 51%)}
+.destiny .poster:after{background:linear-gradient(0deg,#1a0c2466,transparent 28%)}
+.destiny .art{right:0;width:53%;object-position:50% 41%;mask-image:linear-gradient(90deg,transparent,black 42%)}
+.destiny .game-title{position:relative;z-index:1;width:54%;padding:clamp(1.5rem,3vw,2.45rem)}
+.destiny .game-title h3{font-size:clamp(2rem,3.8vw,3.2rem);text-wrap:balance}
+.destiny .game-title p{margin-top:1.4rem}
+.destiny .project-copy{margin-top:1rem;line-height:1.55;color:#f1e9f6;max-width:48ch;text-wrap:pretty;font-size:1.075rem}
+.project-links{display:flex;flex-wrap:wrap;gap:.45rem 1.6rem;margin-top:1.1rem}
+.project-links .share-game{color:#f2e6ff;font-size:1rem}
+#galeria #gtitle{text-wrap:balance;line-height:1.16}
+#galeria .dismiss{flex:none}
+#compartir:has(img[src$="destiny2.jpg"]) img{object-fit:contain;max-height:38dvh}
+@media(max-width:760px){
+  #proyectos{margin-top:2.3rem}
+  .destiny .poster{background:linear-gradient(165deg,#45203c,var(--panel) 48%)}
+  .destiny .poster:after{background:linear-gradient(0deg,var(--panel) 0%,transparent 100%);inset:6rem 0 auto;height:8.1rem;z-index:-1}
+  .destiny .art{width:70%;height:14rem;object-position:center 49%;mask-image:linear-gradient(90deg,transparent,#000b 36%,#000 65%)}
+  .destiny .game-title{width:100%;padding:1.3rem 1.2rem 1rem}
+  .destiny .game-title p{margin-top:4.2rem;font-size:.94rem}
+  .destiny .game-title h3{font-size:clamp(1.65rem,7.8vw,2.3rem);max-width:9ch}
+  .destiny .project-copy{max-width:none;font-size:1rem}
+  .project-links{gap:.4rem 1rem;justify-content:space-between;margin-top:.75rem}
+  .project-links .promo,.project-links .share-game{font-size:.94rem}
+  .destiny .tags>*{background:#24172fe6}
+}
+@media(max-width:580px){
+  #platforms{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%}
+  #platforms button{padding-inline:.18rem;gap:.35rem}
+  #platforms .ic{display:none}
+}
+@media(max-width:355px){
+  #platforms button{font-size:.86rem;gap:.22rem}
+  .destiny .tags{gap:.3rem}
+  .destiny .tags>*{padding-inline:.4rem;font-size:.78rem}
+  .project-links{gap:.2rem}
+  .project-links .promo,.project-links .share-game{font-size:.87rem}
+}
