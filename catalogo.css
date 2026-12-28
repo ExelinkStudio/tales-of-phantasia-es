@@ -43,10 +43,10 @@
 #clear-all{min-height:2.65rem;font-size:.96rem}
 .browse button:hover,#clear-all:hover,.news:hover,.promo:hover,.soon-tools a:hover{color:white}
 #descargas .games.single{grid-template-columns:minmax(0,1fr)}
-.games.single .game:not(.nd2,.nd3){display:grid;grid-template-columns:1fr 1.03fr}
-.games.single .game:not(.nd2,.nd3) .game-info{padding-top:1.55rem;gap:1.05rem}
-.games.single .game:not(.nd2,.nd3) .poster{display:flex;align-items:center}
-.games.single .game:not(.nd2,.nd3) .poster:after{background:linear-gradient(270deg,var(--panel),transparent 15%)}
+.games.single .game{display:grid;grid-template-columns:1fr 1.03fr}
+.games.single .game .game-info{padding-top:1.55rem;gap:1.05rem}
+.games.single .game .poster{display:flex;align-items:center}
+.games.single .game .poster:after{background:linear-gradient(270deg,var(--panel),transparent 15%)}
 .game .save-game{position:absolute;right:1rem;top:1rem;width:2.72rem;height:2.72rem;z-index:2;border-radius:50%;background:#0a0828da;color:#fffcff;display:grid;place-items:center;border:1px solid #f8f8ff66;backdrop-filter:blur(6px);box-shadow:0 2px 12px #09072535;transition:transform .2s,background .2s}
 .game .save-game:hover{background:#241c4f;transform:translateY(-2px)}
 .game .save-game[aria-pressed=true]{border-color:var(--sun);background:#211837fa}
@@ -98,7 +98,7 @@
   .tools .gh{margin-right:0}
   .top-inner{gap:.55rem}
   .tools{gap:.22rem}
-  .games.single .game:not(.nd2,.nd3){grid-template-columns:.93fr 1.07fr}
+  .games.single .game{grid-template-columns:.93fr 1.07fr}
   .install .section-head h2{max-width:20rem}
 }
 @media(max-width:1010px) and (min-width:941px){.to-search{display:none}}
@@ -112,8 +112,8 @@
   .status-select select{padding-left:1rem;padding-right:2.35rem}
   .status-select .ic:first-child{display:none}
   .browse-info{gap:.85rem}
-  .games.single .game:not(.nd2,.nd3) .art{object-position:center 30%;width:75%}
-  .games.single .game:not(.nd2,.nd3) .game-title h3{font-size:3.25vw}
+  .games.single .game .art{object-position:center 30%;width:75%}
+  .games.single .game .game-title h3{font-size:3.25vw}
   .future .game-title h3{font-size:3.15vw}
   .future .tags span{font-size:.82rem}
   .soon-tools{padding:1rem;gap:.6rem}
@@ -129,11 +129,11 @@
   .hero .btn{padding-inline:1.04rem}
   #descargas .games.single .game{display:flex}
   #descargas .games.single .game-info{padding-top:0}
-  #descargas .games.single .game:not(.nd2,.nd3) .art{width:62%;object-position:center 29%}
+  #descargas .games.single .game .art{width:62%;object-position:center 29%}
   #descargas .games.single .game.cross .art{width:66%;object-position:center 38%}
-  #descargas .games.single .game:not(.nd2,.nd3) .poster:after{background:linear-gradient(0deg,var(--panel) 0%,transparent 26%)}
-  #descargas .games.single .game:not(.nd2,.nd3) .game-title h3{font-size:clamp(2.04rem,7.3vw,2.62rem)}
-  .games.single .game:not(.nd2,.nd3) .game-info{gap:1.32rem}
+  #descargas .games.single .game .poster:after{background:linear-gradient(0deg,var(--panel) 0%,transparent 26%)}
+  #descargas .games.single .game .game-title h3{font-size:clamp(2.04rem,7.3vw,2.62rem)}
+  .games.single .game .game-info{gap:1.32rem}
   .future.single .soon-tools{flex-direction:row;align-items:center;justify-content:space-between}
   .future.single .soon-tools>*{padding:0;border:none}
   .future .game-title h3{font-size:clamp(1.6rem,7.05vw,2.15rem)}
@@ -183,8 +183,8 @@
   #proximos{margin-top:2.3rem}
   .game .save-game{top:.75rem;right:.75rem}
   .game .meta{font-size:.88rem}
-  #descargas .games.single .game:not(.nd2,.nd3) .game-title h3{font-size:clamp(1.6rem,7.8vw,2.4rem)}
-  .games.single .game:not(.nd2,.nd3) .game-info{gap:1.08rem}
+  #descargas .games.single .game .game-title h3{font-size:clamp(1.6rem,7.8vw,2.4rem)}
+  .games.single .game .game-info{gap:1.08rem}
   #novedad .dialog-end{gap:1.5rem}
 }
 @media(max-width:405px){
@@ -233,3 +233,9 @@
 @media(max-width:360px){.hero-copy>p{font-size:1rem}}
 .empty .ink-face:before{background-position:100% 81.8%;background-size:370%}
 
+
+/* Fichas GBA disponibles: mismo diseño y controles que PSP, con sus propios colores. */
+.game.nd2{--panel:#1b1636;--shade:#2c1d56;--accent:#cbb0ff;--edge:#54417d}
+.game.nd3{--panel:#0f2232;--shade:#123743;--accent:#9ce9c0;--edge:#276155}
+.gba-games .art{width:75%;object-position:66% center}
+.gba-games .nd3 .art{object-position:70% center}

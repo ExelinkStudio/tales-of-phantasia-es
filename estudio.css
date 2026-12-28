@@ -393,3 +393,9 @@ dialog::backdrop{background:#050418d6;backdrop-filter:blur(6px)}
   *,*::before,*::after{transition:none!important;animation:none!important}
 }
 
+
+/* La proporción original de GBA es 3:2, sin recortar ni deformar capturas. */
+.shots-gba{aspect-ratio:3/1}
+.shots-gba img{image-rendering:pixelated}
+.shots-gba.shots-four button:last-child{grid-column:span 2}
+.viewer img.is-gba{image-rendering:pixelated}

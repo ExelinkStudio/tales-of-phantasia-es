@@ -76,7 +76,7 @@ for (const card of all('.game[data-state="disponible"]')) {
   }));
   if (!shots.length) continue;
   editions[card.id] = {
-    title:meta.title, version:meta.version, size:meta.size, text:meta.features,
+    title:meta.title, version:meta.version, size:meta.size, text:meta.features, console:meta.console,
     patch:one('.get', card).getAttribute('href'), shots
   };
   const btn = document.createElement('button');
@@ -99,6 +99,7 @@ function setShot(key, index) {
       one('.next',gallery).before(b);
     });
   }
+  screenImage.classList.toggle('is-gba', item.console === 'GBA');
   screenImage.src = img.src;
   screenImage.alt = img.alt;
   one('#screen-name').textContent = img.title + ' · ' + item.version;
