@@ -1,13 +1,13 @@
-# Cómo usar ExeLink Parches v2.0
+# Cómo usar ExeLink Parches v2.0.1
 
 Elegí tu plataforma para descargar la app. Necesitás tu propia copia del juego. El parcheador procesa tu archivo en el dispositivo y guarda el resultado por separado.
 
 | Plataforma | Requisitos | Descargar |
 | :--- | :--- | :--- |
-| Windows x64 | .NET Framework y Microsoft Edge WebView2 Runtime | [EXE portátil · 2,6 MiB](https://exelinkstudio.github.io/tales-of-phantasia-es/descargas/exelink-parches-v2.0/ExeLink-Parches-Windows-x64.exe) |
-| Android | Android 8.0 o posterior con WebView actualizado | [APK · 2,7 MiB](https://exelinkstudio.github.io/tales-of-phantasia-es/descargas/exelink-parches-v2.0/ExeLink-Parches-Android.apk) |
+| Windows x64 | .NET Framework y Microsoft Edge WebView2 Runtime | [EXE portátil · 2,8 MiB](https://exelinkstudio.github.io/tales-of-phantasia-es/descargas/exelink-parches-v2.0.1/ExeLink-Parches-Windows-x64.exe) |
+| Android | Android 8.0 o posterior con WebView actualizado | [APK · 2,9 MiB](https://exelinkstudio.github.io/tales-of-phantasia-es/descargas/exelink-parches-v2.0.1/ExeLink-Parches-Android.apk) |
 
-[Ver la interfaz de Windows](https://exelinkstudio.github.io/tales-of-phantasia-es/assets/parches-v2-windows.png) · [Ver la interfaz de Android](https://exelinkstudio.github.io/tales-of-phantasia-es/assets/parches-v2-android.png) · [Verificar las descargas](../SHA256SUMS.txt)
+[Ver la interfaz de Windows](https://exelinkstudio.github.io/tales-of-phantasia-es/assets/parches-v2-windows.png?v=201) · [Ver la interfaz de Android](https://exelinkstudio.github.io/tales-of-phantasia-es/assets/parches-v2-android.png?v=201) · [Verificar las descargas](../SHA256SUMS.txt)
 
 ## Parches de ExeLink Studio
 
@@ -19,13 +19,15 @@ Elegí tu plataforma para descargar la app. Necesitás tu propia copia del juego
 
 ### Actualizaciones y uso sin conexión
 
+**Si ya tenés la app v2.0**, descargá la v2.0.1 una vez para ver las etiquetas de las betas. Si ya aplicaste la v0.1 de Narikiri Dungeon 2 o 3, podés seguir jugando con la misma ROM traducida.
+
 El catálogo se consulta al iniciar la app y al tocar **Actualizar**. Las novedades aparecen cuando se publican sus datos de compatibilidad. Para actualizar una traducción, repetí los pasos con tu original limpio. Una consulta del catálogo no modifica tus juegos guardados.
 
 La primera descarga de un parche de PSP o una versión nueva requiere conexión. Si el parche verificado sigue en la caché del dispositivo, podés reutilizarlo sin descargarlo otra vez.
 
 ### GBA · Narikiri Dungeon 2 y 3
 
-La app incluye las dos traducciones de prueba **v0.1**. Cada juego requiere su propia ROM japonesa original en formato `.gba`. Podés aplicar estas versiones sin conexión. Ambas traducciones siguen en desarrollo.
+La app incluye las dos traducciones **Beta v0.1**. Cada juego requiere su propia ROM japonesa original en formato `.gba`. Podés aplicar estas versiones sin conexión. Ambas traducciones siguen en desarrollo.
 
 ## Parche manual
 

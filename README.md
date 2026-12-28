@@ -106,14 +106,14 @@ Capturas de la traducción en PPSSPP. Tocá una imagen para ampliarla.
 
 ## ExeLink Parches
 
-[![Catálogo de ExeLink Parches v2.0 para Windows y Android](https://exelinkstudio.github.io/tales-of-phantasia-es/assets/parches-v2-windows.png)](https://exelinkstudio.github.io/tales-of-phantasia-es/#instalacion)
+[![Catálogo de ExeLink Parches v2.0.1 para Windows y Android](https://exelinkstudio.github.io/tales-of-phantasia-es/assets/parches-v2-windows.png?v=201)](https://exelinkstudio.github.io/tales-of-phantasia-es/#instalacion)
 
-**ExeLink Parches v2.0** detecta tu ROM o ISO y busca la traducción compatible. El archivo se procesa en tu dispositivo. Conservá el original para las próximas actualizaciones.
+**ExeLink Parches v2.0.1** detecta tu ROM o ISO y busca la traducción compatible. El archivo se procesa en tu dispositivo. Conservá el original para las próximas actualizaciones.
 
 | Plataforma | Requisitos | Descargar |
 | :--- | :--- | :--- |
-| Windows x64 | .NET Framework y Microsoft Edge WebView2 Runtime | [EXE portátil · 2,6 MiB](https://exelinkstudio.github.io/tales-of-phantasia-es/descargas/exelink-parches-v2.0/ExeLink-Parches-Windows-x64.exe) |
-| Android | Android 8.0 o posterior con WebView actualizado | [APK · 2,7 MiB](https://exelinkstudio.github.io/tales-of-phantasia-es/descargas/exelink-parches-v2.0/ExeLink-Parches-Android.apk) |
+| Windows x64 | .NET Framework y Microsoft Edge WebView2 Runtime | [EXE portátil · 2,8 MiB](https://exelinkstudio.github.io/tales-of-phantasia-es/descargas/exelink-parches-v2.0.1/ExeLink-Parches-Windows-x64.exe) |
+| Android | Android 8.0 o posterior con WebView actualizado | [APK · 2,9 MiB](https://exelinkstudio.github.io/tales-of-phantasia-es/descargas/exelink-parches-v2.0.1/ExeLink-Parches-Android.apk) |
 
 ### Cómo usarlo
 
@@ -121,11 +121,15 @@ Capturas de la traducción en PPSSPP. Tocá una imagen para ampliarla.
 2. En **PSP**, elegí Narikiri Dungeon X o Cross Edition. Para obtener ambos, usá la misma ISO limpia una vez por juego. En **GBA**, cada ROM se reconoce automáticamente. La app incluye las versiones de prueba v0.1 de Narikiri Dungeon 2 y 3.
 3. Pulsá **Aplicar parche**, elegí un nombre nuevo y esperá a que aparezca **Juego guardado**.
 
-El catálogo se actualiza al abrir la app o al pulsar **Actualizar**. La primera descarga de cada parche de PSP requiere conexión.
+**Si ya tenés la app v2.0**, descargá la v2.0.1 una vez para ver las etiquetas de las betas. Si ya aplicaste la v0.1 de Narikiri Dungeon 2 o 3, podés seguir jugando con la misma ROM traducida.
+
+El catálogo se actualiza al abrir la app o al pulsar **Actualizar**. La primera descarga de cada parche de PSP requiere conexión. Las betas de GBA también se pueden aplicar sin conexión.
+
+[Ver las betas de Narikiri Dungeon 2 y 3](https://exelinkstudio.github.io/tales-of-phantasia-es/#proximos) · [Próximo proyecto · Tales of Destiny 2 para PS2](https://exelinkstudio.github.io/tales-of-phantasia-es/#proyectos)
 
 **¿Ya tenés un parche?** En **Parche manual**, elegí el juego y el archivo del parche. Podés usar XDelta, BPS, IPS o UPS sin conexión.
 
-[Guía de uso y formatos compatibles](docs/INSTALACION.md) · [Novedades de v2.0](CHANGELOG.md#exelink-parches) · [Huellas SHA-256](SHA256SUMS.txt)
+[Guía de uso y formatos compatibles](docs/INSTALACION.md) · [Novedades de v2.0.1](CHANGELOG.md#exelink-parches) · [Huellas SHA-256](SHA256SUMS.txt)
 
 ---
 
@@ -144,7 +148,7 @@ La traducción merece respetar las emociones, las personalidades y los mundos qu
 | :--- | :---: | :--- |
 | Narikiri Dungeon X | **v0.6** | [Historial de Narikiri](CHANGELOG.md#narikiri-dungeon-x) |
 | Cross Edition | **v0.5** | [Historial de Cross](CHANGELOG.md#cross-edition) |
-| ExeLink Parches | **v2.0** | [Historial del parcheador](CHANGELOG.md#exelink-parches) |
+| ExeLink Parches | **v2.0.1** | [Historial del parcheador](CHANGELOG.md#exelink-parches) |
 
 Las versiones v0.1–v0.4 registran la evolución del proyecto; Narikiri v0.6 y Cross Edition v0.5 son las publicaciones vigentes. Cada nueva publicación detallará lo añadido, corregido, mejorado y comprobado, y las pruebas todavía pendientes de realizar.
 

@@ -93,6 +93,13 @@ Las versiones históricas fueron numeradas retrospectivamente para ordenar las e
 
 ## ExeLink Parches
 
+### v2.0.1 · Windows y Android
+
+- Narikiri Dungeon 2 y Narikiri Dungeon 3 muestran **Beta v0.1** en el catálogo y al elegir una ROM, incluso sin conexión.
+- El catálogo reconoce los cambios de estado aunque el número de versión se mantenga. También admite los parches alojados en la página de ExeLink Studio.
+- Tales of Destiny 2 para PS2 aparece en una sección de próximos proyectos. Todavía no hay un parche disponible.
+- Los archivos de traducción de GBA siguen siendo los mismos de la v0.1.
+
 ### v2.0 · Windows y Android
 
 [Descargas y guía](https://exelinkstudio.github.io/tales-of-phantasia-es/#instalacion) · [Instrucciones detalladas](docs/INSTALACION.md)
