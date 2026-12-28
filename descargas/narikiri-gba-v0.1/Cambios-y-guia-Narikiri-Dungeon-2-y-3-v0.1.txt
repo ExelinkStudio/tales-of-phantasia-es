@@ -1,0 +1,118 @@
+﻿EXELINK STUDIO
+Tales of the World · Narikiri Dungeon 2 y 3
+Game Boy Advance  /  Español latino  /  v0.1
+
+Esta primera versión de prueba reúne los avances de traducción de ambos
+juegos. Todavía pueden aparecer textos sin traducir o detalles de formato
+en escenas que faltan revisar en partida.
+
+CÓMO ELEGIR EL PARCHE
+──────────────────────────────────────────────────────────────────────
+Cada parche se aplica directamente a la ROM japonesa de su propio juego.
+Si ya probaste una traducción anterior, volvé a partir del original.
+
+Narikiri Dungeon 2
+  Original   Tales of the World - Narikiri Dungeon 2 (Japan).gba
+  Tamaño     8 MiB  ·  CRC32 231B9FCA
+  Parche     Narikiri-Dungeon-2-ES-Latino-v0.1.xdelta
+
+Narikiri Dungeon 3
+  Original   Tales of the World - Narikiri Dungeon 3 (Japan).gba
+  Tamaño     16 MiB  ·  CRC32 1867CCEF
+  Parche     Narikiri-Dungeon-3-ES-Latino-v0.1.xdelta
+
+1. Extraé el parche y, si corresponde, descomprimí la ROM japonesa.
+2. En Exelink Parches, elegí el archivo .gba original y su .xdelta.
+3. Guardá el resultado con otro nombre, por ejemplo ND2-ES.gba o
+   ND3-ES.gba. Conservá el original y una copia de tus partidas.
+4. Abrí el nuevo archivo .gba en tu emulador o dispositivo de GBA.
+
+
+01   NARIKIRI DUNGEON 2  /  v0.1
+──────────────────────────────────────────────────────────────────────
+Historia y exploración
+• Se tradujeron diálogos de la historia, conversaciones con habitantes,
+  encargos, tutoriales y avisos de combate.
+• Se adaptaron los carteles de Regnia y los nombres de lugares como
+  la Mina Oscura, la Cueva Helada y el Gran Árbol.
+• Se corrigió un salto de línea que separaba la última letra de una
+  palabra en diálogos como el de Stella sobre el Gran Árbol.
+
+Menús, objetos y combate
+• Se tradujeron los nombres y descripciones de 156 objetos, además de
+  textos de artes, trajes, enemigos y fichas de personajes.
+• Se ajustó el inventario para aprovechar el ancho disponible sin mover
+  la columna de cantidades. Se adaptaron los nombres de 12 recetas.
+• Se recuperó el rótulo «Gald» junto al dinero del grupo y se ajustó
+  la separación entre el nombre de la moneda y la cantidad.
+• Se revisaron las opciones de formación y estrategia, los avisos de
+  batalla, los resultados y los botones gráficos «Sí» y «No».
+
+
+02   NARIKIRI DUNGEON 3  /  v0.1
+──────────────────────────────────────────────────────────────────────
+Historia y misiones
+• Se tradujeron las cuatro pantallas del prólogo de Minacle, con el
+  contorno dorado del texto sobre los fondos originales.
+• Se adaptaron los diálogos, los objetivos de misión y los carteles
+  de lugares como la Plaza Minacle, las Ruinas Remi y la Aldea Katz.
+• Se tradujeron los anuncios de inicio de misión, victoria y derrota,
+  el indicador de turno y el contador de turnos restantes.
+• Se redibujaron las órdenes del menú táctico, entre ellas Fin de turno,
+  Minimapa, Objetivo, Enemigos, Retirada y Suspender.
+
+Menús, objetos y bestiario
+• Se tradujeron los nombres y descripciones de 122 objetos, así como
+  textos de artes, equipo, trajes, personajes y enemigos.
+• Se adaptaron los nombres de 22 recetas al espacio de la lista.
+• En Formación, los espacios sin personaje ahora indican «Vacío».
+• Se compactó la numeración del bestiario para que entren nombres de
+  hasta 12 caracteres sin cambiar la letra de los nombres. «Roper verde»,
+  «Ala sombría» y «Conejo veloz» ya caben en una sola fila.
+• Se corrigió el desbordamiento que dejaba parte de la lista sobre el
+  mapa después de cerrar el bestiario.
+
+
+03   MEJORAS QUE COMPARTEN LOS DOS JUEGOS
+──────────────────────────────────────────────────────────────────────
+• Se adaptaron los logotipos de título y se agregó una segunda pantalla
+  independiente de Exelink Studio. Las marcas originales se conservan.
+• Se agregó «Traducción por EXELINK STUDIO v 0.1» en el título y se
+  tradujeron los cargos y secciones de los créditos finales.
+• El teclado latino incluye Ñ, ñ, vocales con tilde y Ü, ü. Se mantienen
+  los teclados alternativos y la posibilidad de usar nombres japoneses.
+• Se ajustaron las fuentes y el espaciado para aprovechar mejor los
+  cuadros de diálogo, respetar palabras completas y conservar las pausas.
+• Se adaptaron gráficos de los menús de inicio, pausa, selección de
+  objetivo y resultados. Se usaron PV, PT y NV en los indicadores
+  revisados y se conservaron Gald y EXP.
+• Se ajustaron los nombres de los platos para dejar espacio al cursor.
+
+PARTIDAS Y REPORTES
+──────────────────────────────────────────────────────────────────────
+En partidas anteriores, algunos símbolos de nombres personalizados
+pueden verse distintos porque el teclado reutiliza esas posiciones
+para letras del español.
+
+Si encontrás un error, indicá el juego, la versión, el dispositivo y
+los pasos para reproducirlo. Una captura y una copia de la partida .sav
+justo antes del problema ayudan a localizarlo.
+
+VERIFICACIÓN
+──────────────────────────────────────────────────────────────────────
+Se aplicaron ambos parches con el motor de Exelink Parches para Windows
+y con xdelta. Los resultados coinciden con las ROM de prueba del proyecto.
+Esta comprobación cubre la aplicación de los parches. Sigue pendiente
+la revisión completa en partida y en distintos dispositivos.
+
+Narikiri Dungeon 2 · v0.1
+SHA-256 del parche
+a01d6cdfdb7e6426ec4ac92cc1305cde1bb947e03858e02d21b8ee160fbeadc9
+SHA-256 de la ROM en español
+2456ef678edc2272241f6081056ced786b7f98fc5361bb4d59092fd196144125
+
+Narikiri Dungeon 3 · v0.1
+SHA-256 del parche
+b2d53fd35d4c9850caf9fdce1191ce6099f74421a1c0f8afb1f3cb22310777c3
+SHA-256 de la ROM en español
+7410bcea638425cd8e3973c19d1088d43d7b37f118f50f839dd0062e0cfe1100

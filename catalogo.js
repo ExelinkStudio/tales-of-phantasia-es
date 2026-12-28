@@ -222,9 +222,11 @@
       c.node.hidden=!visible.includes(c);
       markSaved(c);
     });
-    one('.released').hidden=!ready;
-    coming.hidden=!future;
-    one('.guide-pick').hidden=ready<2;
+    const firstCount=visible.filter(c=>c.node.closest('.released')).length;
+    const gbaCount=visible.filter(c=>c.node.closest('#proximos')).length;
+    one('.released').hidden=!firstCount;
+    coming.hidden=!gbaCount;
+    one('.guide-pick').hidden=firstCount<2;
     empty.hidden=!!visible.length;
     if(!visible.length)showEmpty(query,allMatches);
     const total=cards.filter(c=>list.has(c.id)).length;
@@ -239,8 +241,8 @@
       formatCount(ready,'disponible','disponibles'):future?future+' en traducción':'Sin resultados';
     one('.browse-info').dataset.total=formatCount(visible.length,'juego','juegos');
     one('.browse-info').classList.toggle('applied',active);
-    one('.games',coming).classList.toggle('single',future===1);
-    one('.released .games').classList.toggle('single',ready===1);
+    one('.games',coming).classList.toggle('single',gbaCount===1);
+    one('.released .games').classList.toggle('single',firstCount===1);
     if(sync)writeURL();
     highlight();
   }
