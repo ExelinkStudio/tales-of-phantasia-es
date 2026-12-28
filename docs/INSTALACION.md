@@ -1,6 +1,39 @@
-# Cómo instalar los parches de Tales of Phantasia en español para PSP y PPSSPP
+# Cómo usar ExeLink Parches v2.0
 
-Para jugar **Narikiri Dungeon X** o **Cross Edition** en español latino, descargá el parche de [Exelink Studio](https://github.com/ExelinkStudio/tales-of-phantasia-es) que corresponda y aplicalo en Windows o Android. Después podés pasar la ISO resultante a tu PSP o abrirla en PPSSPP.
+Elegí tu plataforma para descargar la app. Necesitás tu propia copia del juego. El parcheador procesa tu archivo en el dispositivo y guarda el resultado por separado.
+
+| Plataforma | Requisitos | Descargar |
+| :--- | :--- | :--- |
+| Windows x64 | .NET Framework y Microsoft Edge WebView2 Runtime | [EXE portátil · 2,6 MiB](https://exelinkstudio.github.io/tales-of-phantasia-es/descargas/exelink-parches-v2.0/ExeLink-Parches-Windows-x64.exe) |
+| Android | Android 8.0 o posterior con WebView actualizado | [APK · 2,7 MiB](https://exelinkstudio.github.io/tales-of-phantasia-es/descargas/exelink-parches-v2.0/ExeLink-Parches-Android.apk) |
+
+[Ver la interfaz de Windows](https://exelinkstudio.github.io/tales-of-phantasia-es/assets/parches-v2-windows.png) · [Ver la interfaz de Android](https://exelinkstudio.github.io/tales-of-phantasia-es/assets/parches-v2-android.png) · [Verificar las descargas](../SHA256SUMS.txt)
+
+## Parches de ExeLink Studio
+
+1. **Windows**. Abrí el EXE portátil. En **Android**, instalá el APK descargado de la página del estudio y abrí la app. Reservá espacio para el original, el parche y las copias temporales.
+2. En **ExeLink Studio**, pulsá **Elegir ROM o ISO**. Si tu archivo está en un ZIP o RAR, extraelo primero.
+3. Seleccioná la ROM o ISO original. La app comprueba su contenido. Si hay varias traducciones compatibles, elegí el juego que querés obtener.
+4. Pulsá **Aplicar parche**. En Windows elegí dónde guardar la copia antes del proceso. En Android esperá a que aparezca el selector de destino y confirmá el guardado.
+5. Cuando veas **Juego guardado**, abrí el archivo nuevo en tu emulador o transferilo a tu consola.
+
+### Actualizaciones y uso sin conexión
+
+El catálogo se consulta al iniciar la app y al tocar **Actualizar**. Las novedades aparecen cuando se publican sus datos de compatibilidad. Para actualizar una traducción, repetí los pasos con tu original limpio. Una consulta del catálogo no modifica tus juegos guardados.
+
+La primera descarga de un parche de PSP o una versión nueva requiere conexión. Si el parche verificado sigue en la caché del dispositivo, podés reutilizarlo sin descargarlo otra vez.
+
+### GBA · Narikiri Dungeon 2 y 3
+
+La app incluye las dos traducciones de prueba **v0.1**. Cada juego requiere su propia ROM japonesa original en formato `.gba`. Podés aplicar estas versiones sin conexión. Ambas traducciones siguen en desarrollo.
+
+## Parche manual
+
+1. Entrá en **Parche manual** y pulsá **Elegir juego** para seleccionar el original compatible con el parche.
+2. Pulsá **Elegir parche** y buscá tu archivo local. También podés usar parches de otros autores.
+3. Pulsá **Aplicar parche** y elegí un destino nuevo. El modo manual funciona sin conexión.
+
+Admite XDelta/VCDIFF con tabla estándar, sin compresión secundaria y con ventanas de hasta 16 MiB. Para BPS, IPS y UPS, el límite es de 128 MiB por archivo. Los parches IPS no verifican la versión de origen. Comprobá la edición que pide el autor.
 
 ## Base compatible con los dos parches
 
@@ -16,7 +49,7 @@ No necesitás una ROM japonesa distinta de Cross Edition, ni tenés que aplicar 
 
 Aunque el nombre del archivo puede variar, el tamaño y la huella deben coincidir.
 
-### Elegí el juego que querés obtener
+### Descargas opcionales para el modo manual
 
 | Archivo de entrada | Parche | Nombre de salida sugerido |
 | :--- | :--- | :--- |
@@ -24,18 +57,6 @@ Aunque el nombre del archivo puede variar, el tamaño y la huella deben coincidi
 | ISO japonesa original ULJS00293 | [`Cross-Edition-ES-v0.5.xdelta`](https://github.com/ExelinkStudio/tales-of-phantasia-es/releases/download/cross-v0.5/Cross-Edition-ES-v0.5.xdelta) | `Cross Edition ES v0.5.iso` |
 
 **Para tener ambos juegos:** aplicá Narikiri al original, guardá su ISO y luego elegí de nuevo el original japonés (no el resultado de Narikiri). Aplicá Cross y guardalo con otro nombre. Cada parche produce una ISO independiente. No sobrescribas la base ni combines parches.
-
-### Windows
-1. Descargá el archivo EXE portable y el xdelta elegido en [Releases](https://github.com/ExelinkStudio/tales-of-phantasia-es/releases).
-2. Ejecutá Exelink Parches, seleccioná el original, el parche y un destino distinto.
-3. Pulsá **Aplicar parche** y esperá la confirmación. No sobrescribas tu copia original.
-4. Abrí la ISO nueva con PPSSPP o transferila a tu PSP.
-
-### Android
-1. Descargá el APK de la publicación oficial y el xdelta elegido.
-2. Instalá Exelink Parches (Android 8.0+). Si Android pide autorizar la instalación desde esa fuente, revisá que el archivo proceda de esta publicación y desactivá el permiso después.
-3. Seleccioná la ISO original y el parche. Aplicá el parche y pulsá **Guardar resultado**.
-4. Abrí la ISO guardada en el emulador. Reservá espacio suficiente para el archivo original, el parche, el resultado y los archivos temporales.
 
 ## Verificar el resultado
 | ISO generada | Tamaño | SHA-256 |
@@ -52,7 +73,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath "C:\ruta\archivo.iso"
 Los parches se distribuyen en formato xdelta/VCDIFF sin compresión secundaria, con sumas de comprobación. No son compatibles con cualquier revisión o archivo modificado.
 
 ## Actualizar
-Para obtener otra versión, descargá su parche y aplicalo nuevamente a la **ISO japonesa limpia**. Conservá tus partidas normales guardadas dentro de PSP/SAVEDATA y hacé una copia de seguridad. No se garantiza que un estado rápido del emulador creado con una compilación anterior sea compatible: cargá desde el menú Continuar siempre que sea posible.
+Para obtener otra versión, tocá **Actualizar** y volvé a aplicar la traducción a la **ISO japonesa limpia**. Conservá tus partidas normales guardadas dentro de PSP/SAVEDATA y hacé una copia de seguridad. No se garantiza que un estado rápido del emulador creado con una compilación anterior sea compatible: cargá desde el menú Continuar siempre que sea posible.
 
 Si la aplicación informa que el archivo no coincide o el emulador detecta un fallo, no fuerces el archivo. Confirmá los hashes, desactivá trucos/plugins y reportá el dispositivo y los pasos para reproducir el problema.
 

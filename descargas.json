@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "actualizado": "2026-12-12",
+  "actualizado": "2026-12-28",
   "original": {
     "disc_id": "ULJS00293",
     "nombre": "Tales of Phantasia - Narikiri Dungeon X (Japan)",
@@ -43,19 +43,19 @@
     }
   ],
   "parcheador": {
-    "version": "1.0",
-    "tag": "exelink-parches-v1.0",
+    "version": "2.0",
+    "pagina": "https://exelinkstudio.github.io/tales-of-phantasia-es/#instalacion",
     "windows": {
-      "archivo": "Exelink-Parches-Windows-x64.exe",
-      "bytes": 150016,
-      "sha256": "0F1FF043232CE4D7370449BD269D62D88208A5CAE69EA88A48E7C6005619399E",
-      "url": "https://github.com/ExelinkStudio/tales-of-phantasia-es/releases/download/exelink-parches-v1.0/Exelink-Parches-Windows-x64.exe"
+      "archivo": "ExeLink-Parches-Windows-x64.exe",
+      "bytes": 2749440,
+      "sha256": "FEA37AC5653530681BD92FFC7614ECF67CFADB759892A399D1287D35A8A7EEAA",
+      "url": "https://exelinkstudio.github.io/tales-of-phantasia-es/descargas/exelink-parches-v2.0/ExeLink-Parches-Windows-x64.exe"
     },
     "android": {
-      "archivo": "Exelink-Parches-Android.apk",
-      "bytes": 164409,
-      "sha256": "A4F16A938C86718758245D55B7EE1CA27D56E190745489D8D0DEE8DFB02F35BF",
-      "url": "https://github.com/ExelinkStudio/tales-of-phantasia-es/releases/download/exelink-parches-v1.0/Exelink-Parches-Android.apk"
+      "archivo": "ExeLink-Parches-Android.apk",
+      "bytes": 2857212,
+      "sha256": "7D558974E962D9123DD8E53C67DAEF535BE64768352978F2B57A1D18A50C074F",
+      "url": "https://exelinkstudio.github.io/tales-of-phantasia-es/descargas/exelink-parches-v2.0/ExeLink-Parches-Android.apk"
     }
   }
 }

@@ -91,9 +91,19 @@ Las versiones históricas fueron numeradas retrospectivamente para ordenar las e
 - Traducción y revisión de textos en español.
 - Adaptación de la pantalla de título, logotipo Cross Edition, créditos e interfaz.
 
-## Exelink Parches
+## ExeLink Parches
 
-### v1.0 — Disponible
+### v2.0 · Windows y Android
+
+[Descargas y guía](https://exelinkstudio.github.io/tales-of-phantasia-es/#instalacion) · [Instrucciones detalladas](docs/INSTALACION.md)
+
+- **Añadido**. Detección automática del juego, catálogo sincronizado y versiones de prueba v0.1 de Narikiri Dungeon 2 y 3 para GBA.
+- **Mejorado**. Motor común en Rust y modo manual para XDelta, BPS, IPS y UPS. La ISO japonesa compartida permite elegir qué juego de PSP obtener.
+- **Corregido**. El programa reintenta la apertura de la ventana en Windows si se interrumpe el inicio.
+- **Comprobado**. El motor reconstruyó los cuatro juegos y los resultados coincidieron con sus huellas de referencia. Se verificaron el inicio en Windows y la firma del APK.
+- **Pendiente**. Prueba en un dispositivo Android físico.
+
+### v1.0 · Versión anterior
 [Descargar](https://github.com/ExelinkStudio/tales-of-phantasia-es/releases/tag/exelink-parches-v1.0)
 
 - EXE portable Windows x64 y APK Android 8.0+.
