@@ -1,0 +1,2 @@
+fea37ac5653530681bd92ffc7614ecf67cfadb759892a399d1287d35a8a7eeaa  ExeLink-Parches-Windows-x64.exe
+7d558974e962d9123dd8e53c67daef535be64768352978f2b57a1d18a50c074f  ExeLink-Parches-Android.apk
