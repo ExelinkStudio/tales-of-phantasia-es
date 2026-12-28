@@ -105,3 +105,40 @@
   #report-guide summary .ic:first-child{width:1.14rem}
   #rom-dialog .hash{padding:.7rem;gap:.4rem}
 }
+
+/* ExeLink Parches 2.0 */
+#instalacion .patcher-promo{display:grid;grid-template-columns:1.14fr 1fr;gap:4%;align-items:center;margin-bottom:3rem}
+.patcher-label{display:flex;align-items:center;gap:.5rem;color:var(--sun);font-weight:700;margin-bottom:.68rem}
+.patcher-copy h2 span{color:var(--lavender);font:400 1.3em/.85 Pixel,monospace;white-space:nowrap}
+.patcher-copy p,.manual-guide p{color:var(--sub);font-size:1.05rem;line-height:1.62;margin-top:1rem;text-wrap:pretty}
+.patcher-downloads{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.5rem}
+.patcher-downloads .btn{gap:.8rem;min-height:4.25rem;text-align:left;padding:.87rem 1.25rem;min-width:11.5rem}
+.patcher-downloads small{display:block;font:400 .87rem/1.25 var(--sans);letter-spacing:0;margin-top:.18rem}
+.patcher-downloads .ic{width:1.62rem;height:1.62rem}
+.patcher-copy .patcher-note{font-size:.98rem;margin-top:1.25rem}
+.patcher-preview{isolation:isolate;position:relative;padding:2% 13% 4% 0;max-width:34rem;width:100%;justify-self:center}
+.patcher-preview:before{content:"";position:absolute;inset:-4%;background:radial-gradient(ellipse,#59379769 0,transparent 72%);z-index:-1}
+.patcher-preview a{display:block;background:#0b0a20;border:1px solid #6a589e;border-radius:1rem;box-shadow:0 15px 40px #05041582;overflow:hidden;cursor:zoom-in}
+.patcher-preview a:hover{border-color:var(--sun)}
+.patcher-preview a+a{position:absolute;width:26.5%;bottom:0;right:0;padding:3px;border:2px solid #7762ae;box-shadow:0 14px 34px #050415aa}
+.patcher-preview img{display:block;width:100%;height:auto}
+#instalacion .install-intro h3{font-size:clamp(1.5rem,2.3vw,1.98rem)}
+#instalacion .section-head{margin-bottom:1.8rem}
+#instalacion .manual-guide{display:flex;align-items:flex-start;gap:1rem;padding:1.35rem 1.55rem;border:1px solid #53477b;border-radius:1rem;background:#201b3c;margin-bottom:2rem}
+.manual-guide>.ic{color:var(--lavender);margin-top:.14rem}
+.manual-guide p{margin-top:.45rem;font-size:1rem}
+@media(max-width:1020px){
+ #instalacion .patcher-promo{grid-template-columns:1fr;gap:1.6rem}
+ .patcher-preview{max-width:29rem}
+ .patcher-copy{max-width:42rem}
+}
+@media(max-width:560px){
+ .patcher-downloads{display:grid;grid-template-columns:1fr 1fr;gap:.65rem}
+ .patcher-downloads .btn{min-width:0;padding:.8rem .2rem;font-size:.95rem;gap:.4rem;text-align:center}
+ .patcher-downloads .ic{display:none}
+ .patcher-downloads small{font-size:.78rem}
+ .patcher-copy .patcher-note{font-size:.91rem}
+ .patcher-preview a{border-radius:.62rem}
+ #instalacion .manual-guide{padding:1.14rem;gap:.72rem}
+ #instalacion .manual-guide>.ic{display:none}
+}
